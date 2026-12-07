@@ -1,0 +1,10 @@
+title = "Krishnas Scratchpad on the Internet"
+description = "Public Archive of Constitutional Law and Politics"
+base_url = "https://krsnajani.github.io"
+author = "Krishna Jani"
+
+home_file = "content/_index.md"
+posts_dirs = ["content/posts"]
+pages_dir = "content/pages"
+output_dir = "."
+recent_posts_limit = 0

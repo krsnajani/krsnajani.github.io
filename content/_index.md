@@ -1,3 +1,3 @@
-# Public Archive of Constitutional Law and Politics 
+# Namaskaram!
 
-- [Interesting Articles - **CLICK ME**](blog/)
+## Krishna's Scratchpad on the Internet!!
